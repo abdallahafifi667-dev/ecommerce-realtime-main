@@ -24,7 +24,7 @@ const cartRoutes = require("./routes/cartRoutes");
 
 
 const app = express();
-// securityMiddleware(app)
+securityMiddleware(app)
 
 
 // Body parser
